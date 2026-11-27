@@ -1,6 +1,6 @@
 # L'Évasion du Donjon
 
-Projet de Prénom NOM (A) et Prénom NOM (B) - TD13-16 Structures de données & Algorithmique, EIGSI
+Projet de Prénom DEVIC Thomas et Prénom PASCALON Idris - TD13-16 Structures de données & Algorithmique, EIGSI
 
 ## Le jeu
 
